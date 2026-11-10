@@ -1,5 +1,15 @@
 <div align="center">
-  <img src="docs/assets/notion-mcp-banner.png" alt="Notion MCP Server banner" width="100%" />
+
+  <img src="branding/og-image.svg" alt="Notion Automation Suite Hero Banner" width="100%" />
+
+  <br /><br />
+
+  <img src="branding/logo-horizontal.svg" alt="Notion Automation Suite Logo" width="460px" />
+
+  <p align="center">
+    <strong>High-Performance FastMCP Server for Unified Notion Workspace Operations</strong>
+  </p>
+
 </div>
 
 <div align="center">

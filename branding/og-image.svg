@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%">
+  <defs>
+    <radialGradient id="nas-bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#181B26" />
+      <stop offset="60%" stop-color="#0F1117" />
+      <stop offset="100%" stop-color="#08090D" />
+    </radialGradient>
+    <linearGradient id="nas-glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A2BE2" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+    <pattern id="nas-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#252A38" opacity="0.6" />
+    </pattern>
+    <filter id="nas-big-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#nas-bg)" />
+  <rect width="1200" height="630" fill="url(#nas-dots)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="600" cy="210" r="260" fill="#8A2BE2" opacity="0.12" filter="url(#nas-big-glow)" />
+  <circle cx="750" cy="320" r="200" fill="#00E5FF" opacity="0.10" filter="url(#nas-big-glow)" />
+
+  <!-- Central Symbol Scale 1.5 -->
+  <g transform="translate(600, 190) scale(1.5)">
+    <g transform="translate(-50, -50)">
+      <rect x="10" y="10" width="80" height="80" rx="18" fill="#0F1117" stroke="#252A38" stroke-width="2.5" />
+      <path d="M26,30 L48,22 L74,32 L74,68 L52,78 L26,68 Z" fill="#181D29" stroke="url(#nas-glow-grad)" stroke-width="3" filter="url(#nas-big-glow)" />
+      <path d="M36,36 L36,62 L44,62 L56,44 L56,62 L64,62 L64,36 L56,36 L44,54 L44,36 Z" fill="#F0F6FC" />
+      <circle cx="26" cy="30" r="3.5" fill="#8A2BE2" />
+      <circle cx="74" cy="32" r="3.5" fill="#00E5FF" />
+      <circle cx="52" cy="78" r="3.5" fill="#10B981" />
+      <circle cx="48" cy="22" r="3" fill="#F59E0B" />
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <text x="600" y="375" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="52" font-weight="900" fill="#F8FAFC" text-anchor="middle" letter-spacing="-1">
+    Notion <tspan fill="#8A2BE2">Automation</tspan> Suite
+  </text>
+  
+  <text x="600" y="420" font-family="'Inter', sans-serif" font-size="20" font-weight="500" fill="#CBD5E1" text-anchor="middle" letter-spacing="0.5">
+    High-Performance FastMCP Server for Unified Notion Workspace Operations
+  </text>
+
+  <!-- Badges -->
+  <g transform="translate(600, 480)">
+    <rect x="-310" y="0" width="140" height="34" rx="17" fill="#181D29" stroke="#8A2BE2" stroke-width="1.2" />
+    <text x="-240" y="22" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#C084FC" text-anchor="middle">FastMCP 2.0</text>
+
+    <rect x="-150" y="0" width="140" height="34" rx="17" fill="#181D29" stroke="#00E5FF" stroke-width="1.2" />
+    <text x="-80" y="22" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#00E5FF" text-anchor="middle">4 Bases Sync</text>
+
+    <rect x="10" y="0" width="140" height="34" rx="17" fill="#181D29" stroke="#10B981" stroke-width="1.2" />
+    <text x="80" y="22" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#10B981" text-anchor="middle">Idempotent</text>
+
+    <rect x="170" y="0" width="140" height="34" rx="17" fill="#181D29" stroke="#F59E0B" stroke-width="1.2" />
+    <text x="240" y="22" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#FBBF24" text-anchor="middle">Python 3.13</text>
+  </g>
+  
+  <text x="600" y="580" font-family="'JetBrains Mono', monospace" font-size="12" fill="#64748B" text-anchor="middle" letter-spacing="1.5">
+    ECOSSISTEMA TECNOLÓGICO LUCAS BIASON • MODEL CONTEXT PROTOCOL
+  </text>
+</svg>
